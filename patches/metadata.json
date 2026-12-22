@@ -1,5 +1,39 @@
 {
-  "schemaVersion": 3,
-  "status": "ci-baseline",
-  "patches": []
+  "patches": [
+    {
+      "appliesTo": [
+        {
+          "sourceVersion": "1.16.3-0ubuntu1.2",
+          "target": "ubuntu-focal-amd64"
+        }
+      ],
+      "cves": [
+        "CVE-2026-125704"
+      ],
+      "file": "CVE-2026-125704.patch",
+      "id": "CVE-2026-125704",
+      "kind": "security",
+      "sha256": "1e06b2e26ec2b266c4ae7ca9e2e836817089ea8824ad3538ff2e469bdf938dd6",
+      "tests": [
+        {
+          "fixtures": [
+            {
+              "path": "tests/fixtures/versions.txt",
+              "sha256": "1868c7b8484eaab43c1609cb05a34f0794ca52221f95231905455a7c12cd415d"
+            }
+          ],
+          "id": "installed-version",
+          "runner": "ci/ubuntu-focal-amd64/smoke.sh"
+        }
+      ],
+      "title": "Fix Buffer Cleanup During Deserialization",
+      "upstream": {
+        "commit": "3703541094f2d8026a7a70765a1acd0341bd356f",
+        "repository": "https://gitlab.freedesktop.org/gstreamer/gstreamer",
+        "sha256": "2704b004c04480d2649af8e78404c5b96753e4b5d1d1e7599c47320c66f38714",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.20.3-0ubuntu1.3.debian.tar.xz"
+      }
+    }
+  ],
+  "schemaVersion": 3
 }

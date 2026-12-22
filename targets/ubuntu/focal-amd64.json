@@ -1,43 +1,10 @@
 {
-  "id": "ubuntu-focal-amd64",
   "base": {
+    "architecture": "amd64",
+    "codename": "focal",
     "distribution": "Ubuntu",
     "release": "20.04",
-    "codename": "focal",
-    "sourcePocket": "updates",
-    "architecture": "amd64"
-  },
-  "source": {
-    "format": "3.0 (quilt)",
-    "version": "1.16.3-0ubuntu1.2",
-    "publication": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.dsc",
-    "publishedAt": "2024-12-18T13:15:28Z",
-    "descriptor": {
-      "name": "gstreamer1.0_1.16.3-0ubuntu1.2.dsc",
-      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.dsc",
-      "sha256": "28a72f1218dde05b44307f977273146599ec42fd71f9954d96016f55e40fbd1b",
-      "bytes": 3037
-    },
-    "files": [
-      {
-        "name": "gstreamer1.0_1.16.3.orig.tar.xz",
-        "role": "upstream-source",
-        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3.orig.tar.xz",
-        "sha256": "692f037968e454e508b0f71d9674e2e26c78475021407fcf8193b1c7e59543c7",
-        "bytes": 3338692
-      },
-      {
-        "name": "gstreamer1.0_1.16.3-0ubuntu1.2.debian.tar.xz",
-        "role": "ubuntu-packaging",
-        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.debian.tar.xz",
-        "sha256": "bdd169690f8a7a61f52a98cd07546cec82a2cec33b267cd056dac43a5f12d657",
-        "bytes": 45464
-      }
-    ],
-    "signatureVerification": {
-      "verified": false,
-      "note": "The signed Ubuntu source index authenticates the descriptor and archive hashes; individual .dsc uploader signatures were not separately verified."
-    }
+    "sourcePocket": "updates"
   },
   "binaryPackages": [
     "gir1.2-gstreamer-1.0",
@@ -48,17 +15,63 @@
     "libgstreamer1.0-dev"
   ],
   "changelog": {
+    "date": "Fri, 18 Dec 2026 00:00:00 +0000",
     "distribution": "focal",
-    "urgency": "medium",
     "maintainer": "GetPatched Maintainers <packages@getpatched.dev>",
-    "date": "Fri, 18 Dec 2026 00:00:00 +0000"
+    "urgency": "medium"
   },
+  "id": "ubuntu-focal-amd64",
+  "packageVersion": "1.16.3-0ubuntu1.2+getpatched2",
+  "patches": [
+    "CVE-2026-125704"
+  ],
+  "releaseAccess": {
+    "binaryRights": "applicable-component-licenses",
+    "credentialSharingAllowed": false,
+    "policy": "sponsor-first",
+    "restrictionScope": "official-binary-channel-only",
+    "sourceAndNotices": "public-throughout",
+    "sponsorDelayHours": 168,
+    "sponsorEligibility": "any-active-individual-github-sponsorship-tier",
+    "termsFile": "LICENSES/GETPATCHED-CHANNEL-1.md",
+    "termsSha256": "b1ae5a6d5114850bc45070b3b0013e3703680979b2bc3dbdd996e8b10989f5a5"
+  },
+  "releaseSerial": 2,
   "schemaVersion": 2,
+  "source": {
+    "descriptor": {
+      "bytes": 3037,
+      "name": "gstreamer1.0_1.16.3-0ubuntu1.2.dsc",
+      "sha256": "28a72f1218dde05b44307f977273146599ec42fd71f9954d96016f55e40fbd1b",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.dsc"
+    },
+    "files": [
+      {
+        "bytes": 3338692,
+        "name": "gstreamer1.0_1.16.3.orig.tar.xz",
+        "role": "upstream-source",
+        "sha256": "692f037968e454e508b0f71d9674e2e26c78475021407fcf8193b1c7e59543c7",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3.orig.tar.xz"
+      },
+      {
+        "bytes": 45464,
+        "name": "gstreamer1.0_1.16.3-0ubuntu1.2.debian.tar.xz",
+        "role": "ubuntu-packaging",
+        "sha256": "bdd169690f8a7a61f52a98cd07546cec82a2cec33b267cd056dac43a5f12d657",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.debian.tar.xz"
+      }
+    ],
+    "format": "3.0 (quilt)",
+    "publication": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.16.3-0ubuntu1.2.dsc",
+    "publishedAt": "2024-12-18T13:15:28Z",
+    "signatureVerification": {
+      "note": "The signed Ubuntu source index authenticates the descriptor and archive hashes; individual .dsc uploader signatures were not separately verified.",
+      "verified": false
+    },
+    "version": "1.16.3-0ubuntu1.2"
+  },
+  "status": "candidate",
   "supportedSourceVersions": [
     "1.16.3-0ubuntu1.2"
-  ],
-  "packageVersion": "1.16.3-0ubuntu1.2+getpatched1",
-  "releaseSerial": 1,
-  "patches": [],
-  "status": "ci-baseline"
+  ]
 }
