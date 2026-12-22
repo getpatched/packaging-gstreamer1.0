@@ -1,0 +1,20 @@
+{
+  "archiveMember": "debian/patches/CVE-2026-125704.patch",
+  "archiveSha256": "2704b004c04480d2649af8e78404c5b96753e4b5d1d1e7599c47320c66f38714",
+  "commit": "3703541094f2d8026a7a70765a1acd0341bd356f",
+  "donor": "Ubuntu Jammy 1.20.3-0ubuntu1.3",
+  "expectedAfter": {
+    "gst/gstvalue.c": "edb926f81f344c58b882c6e0e4ff9be884a6bee0c3bbcbc0adb9ecc1bb1a19df"
+  },
+  "expectedBefore": {
+    "gst/gstvalue.c": "693cfbc2da8e6e18eed85b06fe5e350083167381b1b5c4e9e055627c0b563c04"
+  },
+  "fileLicense": {
+    "licenseFile": "LICENSES/upstream-COPYING",
+    "path": "patches/CVE-2026-125704.patch",
+    "spdx": "LGPL-2.0-or-later"
+  },
+  "patchSha256": "1e06b2e26ec2b266c4ae7ca9e2e836817089ea8824ad3538ff2e469bdf938dd6",
+  "sourceArchive": "https://archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/gstreamer1.0_1.20.3-0ubuntu1.3.debian.tar.xz",
+  "target": "1.16.3-0ubuntu1.2"
+}

@@ -1,0 +1,40 @@
+{
+  "licensing": {
+    "channelTermsFile": "LICENSES/GETPATCHED-CHANNEL-1.md",
+    "fileLicenses": [
+      {
+        "licenseFile": "LICENSES/upstream-COPYING",
+        "path": "patches/CVE-2026-125704.patch",
+        "spdx": "LGPL-2.0-or-later"
+      }
+    ],
+    "publicContributionsLicenseFile": "LICENSE",
+    "publicContributionsSpdx": "MIT",
+    "upstreamCopyrightFile": "LICENSES/upstream-COPYING",
+    "upstreamLicenses": "preserve"
+  },
+  "package": {
+    "copyrightFile": "LICENSES/source-copyright",
+    "description": "GStreamer core multimedia framework",
+    "source": "gstreamer1.0",
+    "upstreamProject": "GStreamer",
+    "upstreamRepository": "https://gitlab.freedesktop.org/gstreamer/gstreamer"
+  },
+  "patchMetadata": "patches/metadata.json",
+  "project": {
+    "description": "GetPatched recipe for gstreamer1.0",
+    "name": "GetPatched",
+    "repository": "getpatched/packaging-gstreamer1.0"
+  },
+  "regressionTests": {
+    "fixturesDirectory": "tests/fixtures",
+    "runner": "getpatched/platform:verification/regression.py"
+  },
+  "schemaVersion": 3,
+  "targets": [
+    {
+      "file": "targets/ubuntu/focal-amd64.json",
+      "id": "ubuntu-focal-amd64"
+    }
+  ]
+}
